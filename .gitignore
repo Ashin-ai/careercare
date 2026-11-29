@@ -1,0 +1,18 @@
+# Python environment and cache
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Databases with user data and logins
+submissions.db
+submissions_backup_*.db
+
+# Secrets and local tool settings
+.env
+.streamlit/secrets.toml
+.claude/
+
+# Old model backups and duplicate report formats
+model_backups/
+*.xps

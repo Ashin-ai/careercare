@@ -1,0 +1,28 @@
+# Green & cream theme for the Career Recommendation app
+[theme]
+base = "light"
+primaryColor = "#2F7A55"
+backgroundColor = "#FBF7EE"
+secondaryBackgroundColor = "#F4EDDC"
+textColor = "#1E2B26"
+linkColor = "#2F7A55"
+borderColor = "#E6DCC3"
+showWidgetBorder = true
+baseRadius = "medium"
+buttonRadius = "medium"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#F4EDDC"
+dataframeBorderColor = "#E6DCC3"
+greenColor = "#2F7A55"
+greenBackgroundColor = "#E4EFE7"
+greenTextColor = "#1F5A3F"
+showSidebarBorder = false
+
+[theme.sidebar]
+backgroundColor = "#1F4D3A"
+secondaryBackgroundColor = "#2A5E48"
+textColor = "#FBF7EE"
+primaryColor = "#9CC5A9"
+borderColor = "#3C6F58"
